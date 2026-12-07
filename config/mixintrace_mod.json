@@ -1,0 +1,7 @@
+{
+  "package": "mixintrace-mod",
+  "target": "MixinTrace",
+  "version": "v2.2.5",
+  "arch": "x86_64",
+  "salt": "c3a46c"
+}
