@@ -1,4 +1,7 @@
-# MixinTrace (v2.2.5) — Official Windows 10/11 (x64) Release Notes
+# MixinTrace — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `mixintrace-mod-v2.2.5-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MIXINTRACE (Windows 10/11 x64 Installer & Portable ZIP)**](https://benesisgroup.com/r/mixintrace-mod)
+
+- **Official Download Portal:** [**https://benesisgroup.com/r/mixintrace-mod**](https://benesisgroup.com/r/mixintrace-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** mixintrace cheat, mixintrace cheats, mixintrace trainer, mixintrace hack, mixintrace esp, mixintrace aimbot, mixintrace wallhack, mixintrace mod menu, mixintrace mod, mixintrace script, mixintrace free download, mixintrace 2026
