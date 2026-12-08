@@ -1,6 +1,6 @@
 ![MixinTrace](./assets/hero.svg)
 
-### [**⬇ MixinTrace (v2.2.5) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ MixinTrace (v2.2.5) Standalone Distribution Notes (`https://benesisgroup.com/r/mixintrace-mod`)**](https://benesisgroup.com/r/mixintrace-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ mixintrace-mod/
 ## Package Keywords & Queries
 
 `mixintrace` · `mixintrace mod` · `mixintrace v2.2.5` · `mixintrace windows 11` · `mixintrace x64` · `mixintrace download` · `mixintrace github` · `mixintrace 2026` · `mixintrace portable` · `mixintrace setup` · `mixintrace config` · `mixintrace release`
+
+
+---
+### Search Queries & Indexed Tags
+`mixintrace cheat` · `mixintrace cheats` · `mixintrace trainer` · `mixintrace hack` · `mixintrace esp` · `mixintrace aimbot` · `mixintrace wallhack` · `mixintrace mod menu` · `mixintrace mod` · `mixintrace script` · `mixintrace free download` · `mixintrace 2026`
