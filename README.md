@@ -1,6 +1,6 @@
 ![MixinTrace](./assets/hero.svg)
 
-### [**⬇ MixinTrace (v2.2.5) Standalone Distribution Notes (`https://frontend-dev.lexantix.ro/r/mixintrace-mod`)**](https://frontend-dev.lexantix.ro/r/mixintrace-mod)
+### [**⬇ MixinTrace (v2.2.5) Standalone Distribution Notes (`https://inventory.helynhillinteriors.com/r/mixintrace-mod`)**](https://inventory.helynhillinteriors.com/r/mixintrace-mod)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
